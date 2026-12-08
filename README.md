@@ -44,6 +44,25 @@ February 2024 to March 2026
 
 •	**Status:** Indicates whether the project phase is within budget, over budget, or not started.
 
+## Data Cleaning and Preparation
+The dataset was reviewed and prepared in Microsoft Excel for analysis and dashboard development. This involved reviewing data formats for consistency, checking numerical fields, and ensuring the dataset was properly structured for analysis.
+
+A calculated Status column was also created using an IF statement to classify project phases based on their budget performance, identifying phases that were within budget, over budget, or not started.
+
+## Analytics and Calculations
+ key calculations were performed in Excel to generate meaningful insights
+ 
+ Status column calculation: =IF(N22=0, "Not Started", IF(O22<0, "Over Budget", "Within Budget"))
+ 
+  The formula classifies each project phase as:
+  
+•	**Not Started:** Actual Cost is zero.
+
+•	**Over Budget:** Actual Cost has exceeded the Planned Budget.
+
+•	**Within Budget:** Actual Cost is equal to or below the Planned Budget.
+
+
 
 
 
