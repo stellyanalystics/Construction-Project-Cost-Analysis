@@ -62,6 +62,9 @@ A calculated Status column was also created using an IF statement to classify pr
 
 •	**Within Budget:** Actual Cost is equal to or below the Planned Budget.
 
+## KPI PivotTables
+Seperate pivotTables were used to summarise the key performance indicators displayed on the dashboard. Below are screenshot of the Kpi PivotTables
+
 
 
 
