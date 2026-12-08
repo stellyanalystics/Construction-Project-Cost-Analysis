@@ -65,10 +65,11 @@ A calculated Status column was also created using an IF statement to classify pr
 ## KPI PivotTables
 Seperate pivotTables were used to summarise the key performance indicators displayed on the dashboard. Below are screenshot of the Kpi PivotTables
 
-## 1. Total Planned Budget
+1. Total Planned Budget
 
-  This pivotTable summarises the total budget allocated to the construction project
-  ![Total planned budget](planned_budget<img width="286" height="168" alt="Planned_buget" src="https://github.com/user-attachments/assets/bd4ae51e-d5e4-4881-8b17-95337486044e" />
+This pivotTable summarises the total budget allocated to the construction project
+  
+ <img width="286" height="168" alt="Planned_buget" src="https://github.com/user-attachments/assets/bd4ae51e-d5e4-4881-8b17-95337486044e" />
 
 
 
